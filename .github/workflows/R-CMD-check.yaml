@@ -22,7 +22,7 @@ jobs:
           - {os: macos-latest,   r: 'release'}
           - {os: windows-latest, r: 'release'}
           - {os: ubuntu-latest,   r: 'devel', http-user-agent: 'release'}
-          - {os: ubuntu-latest,   r: 'release'}
+          - {os: ubuntu-latest,   r: 'release', rust: '1.71.0'}
           - {os: ubuntu-latest,   r: 'oldrel-1'}
 
     env:
@@ -37,6 +37,13 @@ jobs:
           r-version: ${{ matrix.config.r }}
           http-user-agent: ${{ matrix.config.http-user-agent }}
           use-public-rspm: true
+
+      - name: Set up minimum supported Rust
+        if: matrix.config.rust != ''
+        shell: bash
+        run: |
+          rustup toolchain install ${{ matrix.config.rust }} --profile minimal
+          echo "RUSTUP_TOOLCHAIN=${{ matrix.config.rust }}" >> "$GITHUB_ENV"
 
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:

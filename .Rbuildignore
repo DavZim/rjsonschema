@@ -1,6 +1,7 @@
 ^.*\.Rproj$
 ^\.Rproj\.user$
 ^src/\.cargo$
+^src/vendor$
 ^src/rust/vendor$
 ^src/rust/target$
 ^src/Makevars$
