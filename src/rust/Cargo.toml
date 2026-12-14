@@ -1,14 +1,23 @@
 [package]
 name = 'rjsonschema'
 publish = false
-version = '0.1.0'
+version = '0.1.1'
 edition = '2021'
+rust-version = '1.91'
 
 [lib]
-crate-type = [ 'staticlib' ]
+crate-type = [ 'rlib', 'staticlib' ]
 name = 'rjsonschema'
 
+[[bin]]
+name = 'document'
+path = 'document.rs'
+
 [dependencies]
-extendr-api = '*'
-jsonschema = "0.26.1"
-serde_json = "1.0.133"
+extendr-api = '0.9.0'
+jsonschema = '0.26.1'
+serde_json = '1.0.157'
+
+[profile.release]
+lto = true
+codegen-units = 1

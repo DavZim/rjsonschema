@@ -1,7 +1,7 @@
 Package: rjsonschema
 Type: Package
 Title: A JSON Schema Validator for R
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("David", "Zimmermann-Kollenda", , "david_j_zimmermann@hotmail.com", role = c("aut", "cre")),
     person("Dmitry Dygalo", role = "aut", comment = "jsonschema-rs Rust library"),
@@ -11,8 +11,10 @@ Description: JSON schema validator for R, based on the jsonschema-rs Rust librar
 License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
-Config/rextendr/version: 0.3.1.9001
-SystemRequirements: Cargo (Rust's package manager), rustc (>= 1.70)
+Config/rextendr/version: 0.5.0
+SystemRequirements: Cargo (Rust's package manager), rustc (>= 1.91)
+Depends:
+    R (>= 4.2.0)
 Imports: 
     yyjsonr
 RoxygenNote: 7.3.2
