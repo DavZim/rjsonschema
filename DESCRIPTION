@@ -22,4 +22,6 @@ Suggests:
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
 Roxygen: list(markdown = TRUE)
-URL: https://davzim.github.io/rjsonschema/
+URL: https://github.com/DavZim/rjsonschema,
+    https://davzim.github.io/rjsonschema/
+BugReports: https://github.com/DavZim/rjsonschema/issues
