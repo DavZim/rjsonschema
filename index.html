@@ -120,7 +120,8 @@
 <p>If you want to use this function with <code><a href="https://rdrr.io/r/base/stopifnot.html" class="external-link">stopifnot()</a></code>, or similar assertion libraries, you can set <code>err_on_invalid</code> to <code>TRUE</code>:</p>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="reference/validate.html">validate</a></span><span class="op">(</span>schema <span class="op">=</span> <span class="st">'{"type": "string"}'</span>, instance <span class="op">=</span> <span class="st">'123'</span>, err_on_invalid <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Error in validate(schema = "{\"type\": \"string\"}", instance = "123", : '123 is not of type "string"' for field '/type'</span></span></code></pre></div>
+<span><span class="co">#&gt; Error in `validate()`:</span></span>
+<span><span class="co">#&gt; ! '123 is not of type "string"' for field '/type'</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="full-example">Full Example<a class="anchor" aria-label="anchor" href="#full-example"></a>
