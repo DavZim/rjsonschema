@@ -17,13 +17,13 @@ Source:
 
 Zimmermann-Kollenda D, Dmitry Dygalo, Authors of the dependent Rust
 crates (2026). *rjsonschema: A JSON Schema Validator for R*. R package
-version 0.1.1, <https://github.com/DavZim/rjsonschema>.
+version 0.1.2, <https://github.com/DavZim/rjsonschema>.
 
     @Manual{,
       title = {rjsonschema: A JSON Schema Validator for R},
       author = {David Zimmermann-Kollenda and {Dmitry Dygalo} and {Authors of the dependent Rust crates}},
       year = {2026},
-      note = {R package version 0.1.1},
+      note = {R package version 0.1.2},
       url = {https://github.com/DavZim/rjsonschema},
     }
 
