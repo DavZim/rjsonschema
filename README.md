@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# rjsonschema 
+# rjsonschema
 
 <!-- badges: start -->
 
@@ -97,7 +97,8 @@ assertion libraries, you can set `err_on_invalid` to `TRUE`:
 
 ``` r
 validate(schema = '{"type": "string"}', instance = '123', err_on_invalid = TRUE)
-#> Error in validate(schema = "{\"type\": \"string\"}", instance = "123", : '123 is not of type "string"' for field '/type'
+#> Error in `validate()`:
+#> ! '123 is not of type "string"' for field '/type'
 ```
 
 ## Full Example

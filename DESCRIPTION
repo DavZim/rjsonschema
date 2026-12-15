@@ -17,7 +17,6 @@ Depends:
     R (>= 4.2.0)
 Imports: 
     yyjsonr
-RoxygenNote: 7.3.2
 Suggests: 
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
@@ -25,3 +24,4 @@ Roxygen: list(markdown = TRUE)
 URL: https://github.com/DavZim/rjsonschema,
     https://davzim.github.io/rjsonschema/
 BugReports: https://github.com/DavZim/rjsonschema/issues
+Config/roxygen2/version: 8.1.1
