@@ -1,7 +1,7 @@
 Package: rjsonschema
 Type: Package
 Title: A JSON Schema Validator for R
-Version: 0.1.1
+Version: 0.1.2
 Authors@R: c(
     person("David", "Zimmermann-Kollenda", , "david_j_zimmermann@hotmail.com", role = c("aut", "cre")),
     person("Dmitry Dygalo", role = "aut", comment = "jsonschema-rs Rust library"),

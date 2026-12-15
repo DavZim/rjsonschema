@@ -1,3 +1,7 @@
+# rjsonschema 0.1.2
+
+- Do not regenerate R wrappers during Windows installation, fixing the CRAN Windows build failure (`os error 193` when running the `document` binary) for CRAN.
+
 # rjsonschema 0.1.1
 
 - Update Rust dependencies to extendr-api 0.9.0, jsonschema 0.26.1, and serde_json 1.0.157.
